@@ -1,0 +1,28 @@
+<div class="cardcontainer">
+  <div class="searchbar">
+    <input (keydown.enter)="filterMethod(searchValue)" type="text" [(ngModel)]="searchValue" placeholder="Enter Text">
+    <button  (click)="filterMethod(searchValue)">Search</button>
+    
+  <label>
+    Product Category
+  </label>
+  <select [(ngModel)]="searchValue" (change)="filterMethod(searchValue)" >
+    <option value="">All</option>
+    <option value="milk" touched>Milk</option>
+    <option value="cheese" touched>Cheese</option>
+    <option value="yogurt" touched>yogurt</option>
+  </select>
+
+</div>
+  
+<div *ngFor="let menu of displayMenu" class="card"> 
+  <a routerLink="/order/{{menu.id}}">
+  <mat-card class="example-card">
+        <img mat-card-image [src]= menu.img alt="card image" width="350px" height="280px">
+        <mat-card-title>{{menu.title}}</mat-card-title>
+        <mat-card-subtitle  style="background-color: beige;">{{menu.category}}</mat-card-subtitle>
+        <div> {{menu.content}}</div>
+  </mat-card>  
+  </a>
+</div>  
+</div>

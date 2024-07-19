@@ -1,0 +1,55 @@
+
+.example-card {
+padding:20px;
+  justify-content: space-between;
+  height: 420px;
+  color:black;
+
+  } 
+.card{
+  display:inline-flex;
+  width: 400px;
+  margin:10px;
+}
+.cardcontainer{
+  background-color: rgb(234, 215, 178);
+}
+.card a{
+  text-decoration: none;
+}
+.searchbar{
+align-items: center;
+align-content: center;
+margin-left: 30%;
+padding:20px;
+
+}
+.searchbar button{
+  border-radius: 0 10px 10px 0;color:white;
+  background-color:rgb(24, 43, 219)
+}
+.searchbar input{
+  border-radius: 10px 0 0 10px ;
+}
+.search-container input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px;
+  font-size: 16px;
+}
+.searchbar button[type="submit"] {
+  background-color: #0074D9;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+label{
+  margin-left: 50px;
+  color: white;
+  background-color:rgb(59, 56, 56);
+  border-radius: 5px 0 0 5px;
+  padding-left:5px;
+}

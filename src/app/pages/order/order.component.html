@@ -1,0 +1,45 @@
+<div class="product">
+  <div class="imagecontainer">   <img [src]="product.img" class="productImage"></div>
+ 
+<div class="productDetail">
+    
+    <h6>Product Name : {{product.title}}</h6>
+    <h6>Product category : {{product.category}}</h6>
+    <h6>Product content : {{product.content}}</h6>
+    <h6>Product price : {{product.price}}</h6>
+
+    <form [formGroup]="customerDetails" (ngSubmit)="orderDetails(customerDetails)">
+
+        <mat-form-field appearance="fill" style="padding-right: 30px; margin-top: 100px;">
+          <mat-label>Name</mat-label>
+          <input type="text" matInput formControlName="customerName">
+          <mat-error *ngIf="customerName?.errors?.['required']">Name Required</mat-error>   
+          <mat-error *ngIf="customerName?.errors?.['minlength']">Minimum 3 characters Required</mat-error>
+          <mat-error *ngIf="customerName?.errors?.['pattern']">Numbers are not allowed</mat-error>      
+        </mat-form-field>
+
+        <mat-form-field  appearance="fill" style="padding-right: 30px;">
+          <mat-label>Email</mat-label>
+          <input type="text" matInput formControlName="customerEmail" type="email">
+          <mat-error *ngIf="customerEmail?.errors?.['required']">Email is Required</mat-error>
+          <mat-error *ngIf="customerEmail?.errors?.['pattern']">Enter Valid Email</mat-error>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>Phone</mat-label>
+        <input type="text" matInput formControlName="customerPhone" required="email">
+        <mat-error *ngIf="customerPhone?.errors?.['maxlength']">Phone number must be a 10-digit number</mat-error>
+        <mat-error *ngIf="customerPhone?.errors?.['pattern']">Enter valid mobile number.</mat-error>
+      </mat-form-field><br>
+
+      <mat-form-field appearance="fill" >
+          <mat-label>Address</mat-label>
+          <textarea type="text" matInput formControlName="customerAddress" required></textarea>
+      </mat-form-field><br>
+
+
+  <button type="submit" [disabled]="customerDetails.invalid" mat-raised-button color="primary">Buy Now</button>
+
+       </form>
+
+</div>

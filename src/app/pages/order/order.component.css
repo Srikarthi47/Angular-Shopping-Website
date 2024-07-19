@@ -1,0 +1,26 @@
+.product{
+    display:flex;
+    background-color: rgb(234, 215, 178);
+    height: 90%;
+    border: 15px black;
+
+}
+.productImage{
+    width: 90%;
+    height: 90%;
+    background-origin: padding-box;
+    margin:20px;
+    background-color: rgb(23, 137, 198);
+    padding:10px;
+    border-radius: 20px;
+
+
+}
+.productDetail{
+    border:5px;
+
+}
+.imagecontainer{
+    width:50%;
+    background-color: rgb(234, 215, 178);
+}

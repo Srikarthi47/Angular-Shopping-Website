@@ -1,0 +1,150 @@
+{
+  "menu": [
+    {
+      "id": "1",
+      "img": "../../../assets/images/Amul Moti Homogenized Toned Milk.webp",
+      "title": "Amul Moti Homogenized Toned Milk",
+      "content": "Thick pure milk",
+      "price": 99,
+      "category": "milk"
+    },
+    {
+      "id": "2",
+      "img": "../../../assets/images/Amul Taza Hygenic Liquid Vegetarian.webp",
+      "title": "Amul Taza Hygenic Liquid",
+      "content": "Amul milk meets the PFA standards",
+      "price": 99,
+      "category": "milk"
+    },
+    {
+      "id": "3",
+      "img": "../../../assets/images/cheese block 200 gram.jpg",
+      "title": "cheese block 200 gram",
+      "content": "Amul Cheese - Block",
+      "price": 299,
+      "category": "cheese"
+    },
+    {
+      "id": "4",
+      "img": "../../../assets/images/cheese cheddar.webp",
+      "title": "cheese cheddar",
+      "content": "0 preservatives and chemicals",
+      "price": 199,
+      "category": "cheese"
+    },
+    {
+      "id": "5",
+      "img": "../../../assets/images/cheese slice.webp",
+      "title": "cheese slice",
+      "content": "Milky Mist Cheese - Slices",
+      "price": 199,
+      "category": "cheese"
+    },
+    {
+      "id": "6",
+      "img": "../../../assets/images/Cheese Spread Spicy Garlic.webp",
+      "title": "Cheese Spread Spicy Garlic",
+      "content": "Great ease and economy of usage",
+      "price": 199,
+      "category": "cheese"
+    },
+    {
+      "id": "7",
+      "img": "../../../assets/images/Epigamia Fruit Yogurt Mango.webp",
+      "title": "Epigamia Fruit Yogurt Mango",
+      "content": "Mango flavored yogurt, No added preservatives",
+      "price": 199,
+      "category": "yogurt"
+    },
+    {
+      "id": "8",
+      "img": "../../../assets/images/Heritage Uht Milk pouch.webp",
+      "title": "Heritage Uht Milk pouch",
+      "content": "Making of : Tea or Coffee, Sweets, Khoa, Curd, Buttermilk, Ghee",
+      "price": 199,
+      "category": "milk"
+    },
+    {
+      "id": "9",
+      "img": "../../../assets/images/Mozzarella cheesewebp.webp",
+      "title": "Mozzarella cheesewebp",
+      "content": "More cheese, less filler vs competing products",
+      "price": 199,
+      "category": "cheese"
+    },
+    {
+      "id": "10",
+      "img": "../../../assets/images/Nandhini Good Life Liquid.webp",
+      "title": "Nandhini Good Life Liquid",
+      "content": "Low-Fat, No Chemical Residues, Convenient And Ready-To-Use, Nutritious",
+      "price": 199,
+      "category": "milk"
+    },
+    {
+      "id": "11",
+      "img": "../../../assets/images/Skyr High Protein Plain Yoghurt.webp",
+      "title": "Skyr High Protein Plain Yoghurt",
+      "content": "Contains carbohydrates, Vitamin A, B and riboflavin",
+      "price": 199,
+      "category": "yogurt"
+    },
+    {
+      "id": "12",
+      "img": "../../../assets/images/Stirred Fruit Yoghurt Blueberry.webp",
+      "title": "Stirred Fruit Yoghurt Blueberry",
+      "content": "Delicious, cool refreshing drink in blueberry flavor",
+      "price": 199,
+      "category": "yogurt"
+    }
+  ],
+  "orders": [
+    {
+      "id": "2d5d",
+      "customerName": "Srikarthikeyan",
+      "customerPhone": "9300732477",
+      "customerEmail": "karthi@gmail.com@gmail.com",
+      "customerAddress": "15, kumutham nagar,thiyagadurgam\nKallakurichi",
+      "productName": "Amul Moti Homogenized Toned Milk"
+    },
+    {
+      "id": "12d1",
+      "customerName": "Srikarthi",
+      "customerPhone": "8300732477",
+      "customerEmail": "srikarthi@gmail.com",
+      "customerAddress": "AKT Back Side",
+      "productName": "Amul Taza Hygenic Liquid Vegetarian.jpg"
+    },
+    {
+      "id": "debb",
+      "customerName": "Srikarthi",
+      "customerPhone": "8300732477",
+      "customerEmail": "srikarthi@gmail.com",
+      "customerAddress": "AKT Back Side",
+      "productName": "Amul Moti Homogenized Toned Milk"
+    },
+    {
+      "id": "dcb8",
+      "customerName": "Srikarthi",
+      "customerPhone": "8300732477",
+      "customerEmail": "srikarthi@gmail.com",
+      "customerAddress": "AKT Back Side",
+      "productName": "Amul Moti Homogenized Toned Milk"
+    },
+    {
+      "id": "206a",
+      "customerName": "Srikarthi",
+      "customerPhone": "8300732477",
+      "customerEmail": "srikarthi@gmail.com",
+      "customerAddress": "AKT Back Side",
+      "productName": "Amul Moti Homogenized Toned Milk"
+    },
+    {
+      "id": "3731",
+      "customerName": "Srikarthikeyan",
+      "customerPhone": "8300732477",
+      "customerEmail": "srikarthikeyan212001@gmail.com",
+      "customerAddress": "15, kumutham nagar,thiyagadurgam\nKallakurichi",
+      "productName": "Amul Moti Homogenized Toned Milk"
+    }
+  ]
+}
